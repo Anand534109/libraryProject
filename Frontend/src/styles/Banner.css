@@ -1,0 +1,71 @@
+.banner__Container {
+  width: 100%;
+  height: 88vh;
+  padding-inline: 2rem;
+  padding-bottom: 2rem;
+
+  .banner__image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    border-radius: 1rem;
+    background: url("../assets/CoverPage/banner1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .banner__content {
+      position: absolute;
+      left: 5%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1rem;
+      height: 100%;
+
+      .banner__content-heading h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: #27290f;
+        line-height: 110%;
+      }
+    }
+
+    .banner__content-search {
+      display: flex;
+      gap: 1rem;
+
+      .searchForm {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      .searchIcon {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 1rem;
+        pointer-events: none;
+        opacity: 0.7;
+      }
+
+      input {
+        width: 320px;
+        padding: 0.8rem 1rem 0.8rem 2.8rem;
+        border-radius: 0.75rem;
+        border: 1px solid #27290f;
+        background-color: #f7f8e2;
+        box-sizing: border-box;
+        outline: none;
+      }
+
+      input:focus {
+        border-color: #656a2b;
+        box-shadow: 0 0 0 3px rgba(101, 106, 43, 0.15);
+      }
+    }
+  }
+}
